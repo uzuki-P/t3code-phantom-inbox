@@ -1,7 +1,10 @@
 {
   "version": 1,
+  "id": "phantom-inbox-muted",
   "name": "Phantom Inbox Muted",
   "appearance": "dark",
+  "author": "uzuki-P",
+  "description": "Phantom Inbox with a softer brick red. Inspired by the phone chat in Persona 5, with jagged bubbles and square edges. WCAG AA in dark and light. Unofficial fan theme.",
   "canvas": "#000000",
   "accent": "#A84B4B",
   "colors": {

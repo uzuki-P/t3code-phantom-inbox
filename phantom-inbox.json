@@ -1,7 +1,10 @@
 {
   "version": 1,
+  "id": "phantom-inbox",
   "name": "Phantom Inbox",
   "appearance": "dark",
+  "author": "uzuki-P",
+  "description": "Red, black and white theme inspired by the phone chat in Persona 5: jagged red bubbles, square edges, hard red composer shadow. WCAG AA in dark and light. Unofficial fan theme.",
   "canvas": "#000000",
   "accent": "#D7141A",
   "colors": {
